@@ -19,7 +19,7 @@
 4. [Expense Tracker](https://github.com/morasa-sandeep/Expense-Tracker) – Python project to track and manage daily expenses.
 
 ## 📫 Connect With Me
-- **LinkedIn:** [linkedin.com/in/morasa-sandeep](https://linkedin.com/in/morasa-sandeep)  
-- **Email:** morasa.sandeep@example.com  
+- **LinkedIn:** www.linkedin.com/in/sandeep-morasa-64195028b
+- **Email:** morasasandeep@gmail.com 
 - **Portfolio Website:** Coming Soon 🚀
 
